@@ -1,0 +1,6 @@
+{
+  "name": "PANIC VAULT",
+  "description": "A 2.5D top-down pixel-art multiplayer physics comedy heist game with real-time raycasted shadows, co-op heavy loot hauling, slapstick chaos, and procedural Web Audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
